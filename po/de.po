@@ -156,13 +156,13 @@ msgid "Balanced Mode"
 msgstr "Ausgewogener Modus"
 
 msgid "Camera ejected"
-msgstr "Kamera ausgeworfen"
+msgstr "Kamera entfernt"
 
 msgid "No Camera detected"
 msgstr "Keine Kamera erkannt"
 
 msgid "Camera inserted"
-msgstr "Kamera eingesetzt"
+msgstr "Kamera eingesteckt"
 
 msgid "Camera attached"
 msgstr "Kamera verbunden"
