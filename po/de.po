@@ -49,3 +49,96 @@ msgstr "Fn-Sperre-Kachel"
 
 msgid "Battery mode tile"
 msgstr "Akkumodus-Kachel"
+
+msgid "Touchpad"
+msgstr "Touchpad"
+
+msgid "Touchpad firmware settings"
+msgstr "Touchpad-Firmwareeinstellungen"
+
+msgid "Choose a value to send it to the touchpad. The firmware does not report current values; \"Untracked\" means this extension has not recorded a successful change. Clearing a value does not change the touchpad."
+msgstr "Wähle einen Wert, um ihn an das Touchpad zu senden. Die Firmware meldet keine aktuellen Werte; „Nicht erfasst“ bedeutet, dass diese Erweiterung keine erfolgreiche Änderung gespeichert hat. Das Löschen eines Werts ändert das Touchpad nicht."
+
+msgid "Sensitivity"
+msgstr "Empfindlichkeit"
+
+msgid "Vibration intensity"
+msgstr "Vibrationsstärke"
+
+msgid "Press text"
+msgstr "Text drücken"
+
+msgid "Press picture"
+msgstr "Bild drücken"
+
+msgid "Three-finger drag"
+msgstr "Drei-Finger-Ziehen"
+
+msgid "Mouse-like mode"
+msgstr "Mausmodus"
+
+msgid "Edge brightness"
+msgstr "Helligkeitssteuerung am Rand"
+
+msgid "Edge volume"
+msgstr "Lautstärkesteuerung am Rand"
+
+msgid "Edge control center"
+msgstr "Kontrollzentrum am Rand"
+
+msgid "Edge close or minimize"
+msgstr "Schließen oder Minimieren am Rand"
+
+msgid "Knuckle screenshot"
+msgstr "Screenshot per Knöchel"
+
+msgid "Knuckle screen recording"
+msgstr "Bildschirmaufnahme per Knöchel"
+
+msgid "Untracked"
+msgstr "Nicht erfasst"
+
+msgid "Off"
+msgstr "Aus"
+
+msgid "On"
+msgstr "Ein"
+
+msgid "Low"
+msgstr "Niedrig"
+
+msgid "Medium"
+msgstr "Mittel"
+
+msgid "High"
+msgstr "Hoch"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Ready"
+msgstr "Bereit"
+
+msgid "Saved value cleared; the touchpad was not changed."
+msgstr "Gespeicherter Wert gelöscht; das Touchpad wurde nicht geändert."
+
+msgid "touchpadctl was not found. Install the touchpad gesture package first."
+msgstr "touchpadctl wurde nicht gefunden. Installiere zuerst das Touchpad-Gestenpaket."
+
+msgid "pkexec was not found; administrator authorization is unavailable."
+msgstr "pkexec wurde nicht gefunden; Administratorautorisierung ist nicht verfügbar."
+
+msgid "Waiting for administrator authorization..."
+msgstr "Warte auf Administratorautorisierung …"
+
+msgid "Authorization was cancelled or the command failed."
+msgstr "Die Autorisierung wurde abgebrochen oder der Befehl ist fehlgeschlagen."
+
+msgid "Setting applied successfully."
+msgstr "Einstellung erfolgreich angewendet."
+
+msgid "Could not apply touchpad setting"
+msgstr "Touchpad-Einstellung konnte nicht angewendet werden"
+
+msgid "Could not start touchpadctl"
+msgstr "touchpadctl konnte nicht gestartet werden"

@@ -41,5 +41,77 @@
 			<summary>Show the battery mode Quick Settings tile</summary>
 		</key>
 
+		<key name="touchpad-sensitivity" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied touchpad sensitivity value</summary>
+		</key>
+
+		<key name="touchpad-vibration-intensity" type="i">
+			<range min="-1" max="2"/>
+			<default>-1</default>
+			<summary>Last successfully applied touchpad vibration intensity</summary>
+		</key>
+
+		<key name="touchpad-press-text" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied press text value</summary>
+		</key>
+
+		<key name="touchpad-press-picture" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied press picture value</summary>
+		</key>
+
+		<key name="touchpad-three-finger-drag" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied three-finger drag value</summary>
+		</key>
+
+		<key name="touchpad-mouse-like-mode" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied mouse-like mode value</summary>
+		</key>
+
+		<key name="touchpad-edge-brightness" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied edge brightness value</summary>
+		</key>
+
+		<key name="touchpad-edge-volume" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied edge volume value</summary>
+		</key>
+
+		<key name="touchpad-edge-control-center" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied edge control center value</summary>
+		</key>
+
+		<key name="touchpad-edge-close-or-minimize" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied edge close or minimize value</summary>
+		</key>
+
+		<key name="touchpad-knuckle-screenshot" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied knuckle screenshot value</summary>
+		</key>
+
+		<key name="touchpad-knuckle-screen-record" type="i">
+			<range min="-1" max="1"/>
+			<default>-1</default>
+			<summary>Last successfully applied knuckle screen recording value</summary>
+		</key>
+
 	</schema>
 </schemalist>
