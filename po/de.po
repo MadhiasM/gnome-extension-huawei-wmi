@@ -142,3 +142,36 @@ msgstr "Touchpad-Einstellung konnte nicht angewendet werden"
 
 msgid "Could not start touchpadctl"
 msgstr "touchpadctl konnte nicht gestartet werden"
+
+msgid "Camera"
+msgstr "Kamera"
+
+msgid "Power Unlock\nunavailable on battery"
+msgstr "Power-Entsperrung\nim Akkubetrieb nicht verfügbar"
+
+msgid "Performance Mode"
+msgstr "Leistungsmodus"
+
+msgid "Balanced Mode"
+msgstr "Ausgewogener Modus"
+
+msgid "Camera ejected"
+msgstr "Kamera entfernt"
+
+msgid "No Camera detected"
+msgstr "Keine Kamera erkannt"
+
+msgid "Camera inserted"
+msgstr "Kamera eingesteckt"
+
+msgid "Camera attached"
+msgstr "Kamera verbunden"
+
+msgid "Camera detached"
+msgstr "Kamera getrennt"
+
+msgid "Fn-Lock on"
+msgstr "Fn-Sperre aktiviert"
+
+msgid "Fn-Lock off"
+msgstr "Fn-Sperre deaktiviert"
